@@ -63,7 +63,7 @@ controller. Nothing to install on the system, nothing to disable.
 | --- | --- |
 | Xbox Cloud Gaming (xbox.com/play) | Tested |
 | GeForce NOW (play.geforcenow.com) | Should work, not tested yet |
-| Amazon Luna | Should work, not tested yet |
+| Amazon Luna | Tested |
 | Boosteroid | Should work, not tested yet |
 | gamepad-tester.com, hardwaretester.com | For testing |
 
